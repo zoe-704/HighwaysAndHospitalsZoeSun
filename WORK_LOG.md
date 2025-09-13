@@ -1,9 +1,7 @@
 Name: YOUR NAME HERE
 
-| Date    |  Time  |                                     Update |
-|:--------|:------:|-------------------------------------------:|
-| April 5 | 9-10pm | I tried to write abstract, efficient code. |
-|         |        |                                            |
+| Date    |   Time    | Update                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+|:--------|:---------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| April 5 |  9-10pm   | I tried to write abstract, efficient code.                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Sep 12  |  2-230pm  | Decided to use an adjacency list rather than a matrix due to space restrictions because N_MAX = 1e5 --> 10 gigs of data. Could do iterative, non-recursive DFS using a stack for LIFO and boolean vis array to find disjoint parts of the graph. And then once I've found the disjoint parts of the graph, find the min number of edges needed to connect all nodes except for when hospitalcost is cheap, so you just return n*hospitalcost. |
 
-
-To add a new row to the table, click into a cell and then hit shift-enter.
